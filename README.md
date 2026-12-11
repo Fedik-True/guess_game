@@ -18,3 +18,5 @@ Needs Python 3.12 or newer and nothing else. Five difficulties, from 10 attempts
 ## What's next
 
 I want to move it from the console into a window with Pygame and build an `.exe` from it. There is one rule in this project: **I write the code myself, no agents.** So it goes slowly, and that's fine.
+
+Claude shows up among the contributors because it helped me write this README. The game is mine.
